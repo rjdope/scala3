@@ -1,4 +1,4 @@
-package scala.basics
+package scala.basics.values_variables_and_types
 
 object ValVarLazyVal extends App {
 //  1: Declare a val called applicationName with value "E-Commerce".
