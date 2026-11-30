@@ -1,4 +1,4 @@
-package com.scala
+package scala.basics
 
 import scala.annotation.tailrec
 

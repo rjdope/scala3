@@ -1,4 +1,4 @@
-package com.scala
+package scala.basics
 
 object ControlStructuresPractice extends App {
 //  1: Check whether a customer is eligible for a discount.

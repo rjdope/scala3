@@ -1,4 +1,4 @@
-package com.scala
+package scala.basics
 
 object FunctionsAndMethods extends App {
   //   Instead of writing the same calculation repeatedly,

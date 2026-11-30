@@ -1,4 +1,4 @@
-package com.scala
+package scala.basics
 
 @main
 def startApplication(): Unit = {

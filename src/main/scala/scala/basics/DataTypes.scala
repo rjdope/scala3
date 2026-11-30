@@ -1,4 +1,4 @@
-package com.scala
+package scala.basics
 
 object DataTypes extends App {
     val productId: Long = 10001L
