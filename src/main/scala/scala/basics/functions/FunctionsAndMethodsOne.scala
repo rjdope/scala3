@@ -1,6 +1,6 @@
-package scala.basics
+package scala.basics.functions
 
-object FunctionsAndMethods extends App {
+object FunctionsAndMethodsOne extends App {
   //   Instead of writing the same calculation repeatedly,
   //   you can create a reusable block of code. That reusable block is called a function.
   //  Basic function syntax in Scala 3
