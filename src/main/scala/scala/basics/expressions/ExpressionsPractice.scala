@@ -73,15 +73,15 @@ object ExpressionsPractice extends App {
 
 
   // Exercise 4: Student grading system
-  val marks = 90
+  val studentMarks = 90
   val grade =
-    if marks >= 90 then "A"
-    else if marks >= 80 then "B"
-    else if marks >= 70 then "C"
-    else if marks >= 60 then "D"
+    if studentMarks >= 90 then "A"
+    else if studentMarks >= 80 then "B"
+    else if studentMarks >= 70 then "C"
+    else if studentMarks >= 60 then "D"
     else "Fail"
 
-  println(s"Student Marks: $marks")
+  println(s"Student Marks: $studentMarks")
   println(s"Grade: $grade")
   println("-" * 40)
 
